@@ -31,7 +31,7 @@ the characters of *Wuthering Waves* and *Zenless Zone Zero*.
 
 ```toml
 [dependencies]
-gamut = { git = "https://github.com/tonewright/gamut", tag = "v0.1.0", features = ["tables"] }
+gamut = { git = "https://github.com/tonewright/gamut", tag = "v0.2.0", features = ["tables"] }
 ```
 
 Leave out `tables` if you read materials from the game yourself. Before 1.0 the interface may change in any minor version,

@@ -2,7 +2,7 @@
 
 What changed for a program that uses Gamut, newest first.
 
-## Unreleased
+## 0.2.0
 
 - **A lookup reads only the character it asks for.** The first of *Zenless Zone Zero* takes about 1 ms instead of 28, and
   about 3 ms in a table ten times as large.
