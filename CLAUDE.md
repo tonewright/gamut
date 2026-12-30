@@ -13,7 +13,7 @@ Before you change something:
 
 | Folder | Holds |
 | :--- | :--- |
-| `src` | `zzz` and `wuwa`, a game's material and the rule that reads it; `table`, the lookup; `short`, how a value is written |
+| `src` | `zzz` and `wuwa`, a game's material and the rule that reads it; `table`, a table and its lookup; `shipped`, one that Gamut ships, read by character; `short`, how a value is written |
 | `tables` | the tables, which a program writes |
 | `tools/checks` | the rules below that a machine can check, a crate of its own |
 

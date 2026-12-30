@@ -22,11 +22,14 @@ same for every character belongs in the renderer.
    material differ, so a new game is a new type.
 4. **A mesh is named by its index counts.** A mod states which indices of a mesh it replaces, and the counts tell the meshes
    of a character apart. They also hold no name out of the game's files.
-5. **Text, not a binary form.** A person can read a table, correct it and see in a diff what a game's update changed. It is
-   read once, at the first call.
-6. **Colours of eight bits.** Most were picked as such. The rounding moves none by more than 0.005 in linear light. A colour
+5. **Text, not a binary form.** A person can read a table, correct it and see in a diff what a game's update changed.
+6. **One character is read at a time.** A program shows one or two, and a table gains characters with every version of its
+   game. The first call finds where each starts, and a character is read when it is first asked for. The first
+   lookup of *Zenless Zone Zero* takes about 1 ms, where the whole table took 28, and about 3 ms in a table ten times as
+   large. A file for each character would save the search, a fraction of a millisecond, and scatter what an update changed.
+7. **Colours of eight bits.** Most were picked as such. The rounding moves none by more than 0.005 in linear light. A colour
    past white keeps its numbers.
-7. **Repeats are left out.** A material is written once, a list ends where the rest repeats, and a field that changes nothing
+8. **Repeats are left out.** A material is written once, a list ends where the rest repeats, and a field that changes nothing
    is not written.
 
 ## How the tables are made

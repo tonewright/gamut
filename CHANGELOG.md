@@ -2,6 +2,15 @@
 
 What changed for a program that uses Gamut, newest first.
 
+## 0.2.0
+
+- **A lookup reads only the character it asks for.** The first of *Zenless Zone Zero* takes about 1 ms instead of 28, and
+  about 3 ms in a table ten times as large.
+- **Changed:** `table()` returns a `Shipped`, no longer a `Table`. `material` is as before. For `characters.get(name)` call
+  `character(name)`, and for the characters `names()`.
+  A program that needs a whole `Table` reads one with `Table::read`.
+- **Look up** a part of a character you already have, with `Character::material`.
+
 ## 0.1.0
 
 The first release.

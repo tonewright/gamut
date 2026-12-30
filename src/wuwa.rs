@@ -39,10 +39,10 @@ impl Game for Material {
 
 impl crate::table::Sealed for Material {}
 
-/// The game's characters, as Gamut has them. Read once, at the first call.
+/// The game's characters, as Gamut has them.
 #[cfg(feature = "tables")]
-pub fn table() -> &'static crate::Table<Material> {
-    static TABLE: std::sync::LazyLock<crate::Table<Material>> = std::sync::LazyLock::new(|| crate::Table::read(include_str!("../tables/wuwa.toml")).expect("a test reads it"));
+pub fn table() -> &'static crate::Shipped<Material> {
+    static TABLE: std::sync::LazyLock<crate::Shipped<Material>> = std::sync::LazyLock::new(|| crate::Shipped::of(include_str!("../tables/wuwa.toml")));
     &TABLE
 }
 

@@ -110,11 +110,17 @@ impl<M: PartialEq> Character<M> {
 impl<M> Table<M> {
     /// Returns the material of a part: the section of a character's `mesh` that draws `count` indices from `first` on.
     pub fn material(&self, character: &str, mesh: &str, first: u32, count: u32) -> Option<&M> {
-        let character = self.characters.get(character)?;
+        self.characters.get(character)?.material(mesh, first, count)
+    }
+}
+
+impl<M> Character<M> {
+    /// Returns the material of a part: the section of `mesh` that draws `count` indices from `first` on.
+    pub fn material(&self, mesh: &str, first: u32, count: u32) -> Option<&M> {
         let mut at = 0_u32;
-        for (len, number) in counts(mesh).zip(character.meshes.get(mesh)?) {
+        for (len, number) in counts(mesh).zip(self.meshes.get(mesh)?) {
             if (at, len?) == (first, count) {
-                return character.materials.get(number.checked_sub(1)?);
+                return self.materials.get(number.checked_sub(1)?);
             }
             at = at.checked_add(len?)?;
         }

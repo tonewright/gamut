@@ -31,7 +31,7 @@ the characters of *Wuthering Waves* and *Zenless Zone Zero*.
 
 ```toml
 [dependencies]
-gamut = { git = "https://github.com/tonewright/gamut", tag = "v0.1.0", features = ["tables"] }
+gamut = { git = "https://github.com/tonewright/gamut", tag = "v0.2.0", features = ["tables"] }
 ```
 
 Leave out `tables` if you read materials from the game yourself. Before 1.0 the interface may change in any minor version,
@@ -48,15 +48,16 @@ assert_eq!(material.shadow[0], [0.7454, 0.6038, 0.6038]);
 ```
 
 A character is its name in lower case without spaces, such as `astrayao`. A second body has a name of its own, such as
-`rovermale`. Sunna goes by the Japanese name, `chinatsu`. `table.characters` has them all. A mesh is named by how many
+`rovermale`. Sunna goes by the Japanese name, `chinatsu`. `table.names()` gives them all. A mesh is named by how many
 indices each of its sections draws, so `8364-720` has two sections. The last two arguments are the part's first index
 and its number of indices. A mod usually states both for the part it replaces.
 
-If you know the part but not the mesh, try each name in `table.characters["lighter"].meshes`. In *Wuthering Waves* a few
-meshes share a part's numbers, so check there that only one material fits.
+If you know the part but not the mesh, ask `table.character("lighter")` and try each name in its `meshes`. In *Wuthering
+Waves* a few meshes share a part's numbers, so check there that only one material fits.
 
-The first call of `table` reads the table, which takes some milliseconds in a release build. A lookup gives `None` for
-what the table does not have, and Chroma then uses its own defaults.
+A character is read when you first ask for it, in about a millisecond in a release build. The first call also finds where
+each character starts, which stays quick in a much larger table. A lookup gives `None` for what the table does not have,
+and Chroma then uses its own defaults.
 
 ### Hand it to Chroma
 
