@@ -1,0 +1,22 @@
+# Builds and local files
+/target/
+/tools/checks/target/
+/local/
+
+# A run's output stays on the machine that made it
+*.log
+*.log.*
+*.dmp
+*.stackdump
+*.exe
+*.dll
+*.pdb
+
+# Machine settings
+/.vscode/
+/.idea/
+.env
+.env.*
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

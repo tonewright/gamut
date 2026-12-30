@@ -1,0 +1,1848 @@
+version = 1
+game = "wuwa"
+
+[character.aalto.meshes]
+33513-10494-54252-30582-1656-129 = [1, 2, 3, 3, 0, 0]
+
+[[character.aalto.material]]
+scattering = "#aaaaaa"
+outline = { colour = "#6c6c75", width = 0.7 }
+
+[[character.aalto.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.5 }
+
+[[character.aalto.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.aemeath.meshes]
+25920-36696-12480-95856-68616-7365-34590-1476 = [1, 2, 3, 4, 4, 0, 5, 0]
+35064-33024-52890-3156-97380-51042-70746 = [6, 7, 8, 0, 8, 8, 9]
+
+[[character.aemeath.material]]
+scattering = "#55756f"
+outline = { colour = "#71a5bc", width = 1.2 }
+
+[[character.aemeath.material]]
+scattering = "#54746d"
+outline = { colour = "#71a5bc", width = 2.0 }
+
+[[character.aemeath.material]]
+scattering = "#000000"
+skin = "#e1d5cd"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.aemeath.material]]
+scattering = "#bfc2c3"
+
+[[character.aemeath.material]]
+scattering = "#af9ec4"
+outline = { colour = "#000000", width = 20.0 }
+
+[[character.aemeath.material]]
+scattering = "#bcbcbc"
+
+[[character.aemeath.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#000000", width = 0.18 }
+
+[[character.aemeath.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#000000", width = 0.65 }
+
+[[character.aemeath.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#000000", width = 0.6 }
+
+[character.anna.meshes]
+16401-43461-17688-74454-75660-30948-1404-10530 = [1, 1, 2, 3, 4, 5, 0, 6]
+
+[[character.anna.material]]
+scattering = "#e1c28d"
+outline = { colour = "#6e655c", width = 1.5 }
+
+[[character.anna.material]]
+scattering = "#000000"
+outline = { colour = "#63423a", width = 1.2 }
+
+[[character.anna.material]]
+scattering = "#9590a9"
+outline = { colour = "#444444", width = 1.5 }
+
+[[character.anna.material]]
+scattering = "#9d9fb5"
+outline = { colour = "#696969", width = 1.5 }
+
+[[character.anna.material]]
+scattering = "#9590a9"
+outline = { colour = "#696969", width = 1.5 }
+
+[[character.anna.material]]
+scattering = "#f3faff"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.augusta.meshes]
+13245-43653-12510-99186-55356-18912-7800-1524 = [1, 2, 3, 4, 5, 6, 0, 0]
+
+[[character.augusta.material]]
+scattering = "#d6b4de"
+outline = { colour = "#d4b99c", width = 1.2 }
+
+[[character.augusta.material]]
+scattering = "#d6b4de"
+outline = { colour = "#d4b99c", width = 1.5 }
+
+[[character.augusta.material]]
+scattering = "#000000"
+skin = "#f8e5d3"
+outline = { colour = "#b45b4f", width = 1.5 }
+
+[[character.augusta.material]]
+scattering = "#ffcc96"
+skin = "#f8e5d3"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.augusta.material]]
+scattering = "#dcdae5"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.augusta.material]]
+scattering = "#ffffff"
+
+[character.baizhi.meshes]
+10371-16908-11352-64707-47712-2136-207 = [1, 2, 3, 4, 4, 0, 0]
+
+[[character.baizhi.material]]
+scattering = "#000000"
+outline = { colour = "#16323f", width = 1.0 }
+
+[[character.baizhi.material]]
+scattering = "#000000"
+outline = { colour = "#16323f", width = 1.2 }
+
+[[character.baizhi.material]]
+scattering = "#000000"
+skin = "#f4e8de"
+outline = { colour = "#6c5854", width = 1.2 }
+
+[[character.baizhi.material]]
+scattering = "#000000"
+skin = "#f4e8de"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.brant.meshes]
+16014-22800-11316-91398-64374-1752 = [1, 2, 3, 4, 5, 0]
+
+[[character.brant.material]]
+scattering = "#e1e1e1"
+outline = { colour = "#000000", width = 0.7 }
+
+[[character.brant.material]]
+scattering = "#aaaaaa"
+outline = { colour = "#000000", width = 0.7 }
+
+[[character.brant.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#c26059", width = 1.0 }
+
+[[character.brant.material]]
+scattering = "#9c9c9c"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.0 }
+
+[[character.brant.material]]
+scattering = "#bcbcbc"
+skin = "#fff1e7"
+outline = { colour = "#000000", width = 1.0 }
+
+[character.buling.meshes]
+18381-27465-11676-74232-80268-1464 = [1, 2, 3, 4, 5, 0]
+
+[[character.buling.material]]
+scattering = "#949492"
+outline = { colour = "#3f424a", width = 1.2 }
+
+[[character.buling.material]]
+scattering = "#949492"
+outline = { colour = "#69687b", width = 1.2 }
+
+[[character.buling.material]]
+scattering = "#c4c4c4"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.buling.material]]
+scattering = "#c4c4c4"
+skin = "#f8ccab"
+outline = { colour = "#545454", width = 1.5 }
+
+[[character.buling.material]]
+scattering = "#c4c4c4"
+skin = "#f8ccab"
+outline = { colour = "#9695b2", width = 1.5 }
+
+[character.calcharo.meshes]
+27543 = [6]
+28608 = [3]
+6300-21609-11694-28167-11721-1524-216 = [1, 1, 2, 4, 5, 0, 0]
+6300-21609-11694-28608-28167-11721-1524-216 = [1, 1, 2, 3, 4, 5, 0, 0]
+
+[[character.calcharo.material]]
+scattering = "#aaaaaa"
+outline = { colour = "#676b73", width = 0.7 }
+
+[[character.calcharo.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.5 }
+
+[[character.calcharo.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#161e28", width = 1.5 }
+
+[[character.calcharo.material]]
+scattering = "#000000"
+outline = { colour = "#0d1622", width = 1.5 }
+
+[[character.calcharo.material]]
+scattering = "#000000"
+outline = { colour = "#121922", width = 1.5 }
+
+[[character.calcharo.material]]
+scattering = "#000000"
+skin = "#fff2e8"
+
+[character.camellya.meshes]
+7464-17802-12006-92481-39228-1896-84 = [1, 1, 2, 3, 3, 0, 0]
+
+[[character.camellya.material]]
+scattering = "#aca7d0"
+outline = { colour = "#1c2620", width = 1.5 }
+
+[[character.camellya.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.camellya.material]]
+scattering = "#adafe1"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.cantarella.meshes]
+17322-30504-13488-82620-33396-35934-1980-1470 = [1, 1, 2, 3, 3, 4, 0, 5]
+
+[[character.cantarella.material]]
+scattering = "#e3dee7"
+outline = { colour = "#646589", width = 1.2 }
+
+[[character.cantarella.material]]
+scattering = "#000000"
+skin = "#f4e8de"
+outline = { colour = "#a78883", width = 1.2 }
+
+[[character.cantarella.material]]
+scattering = "#dadbf1"
+skin = "#f4e8de"
+outline = { colour = "#74777e", width = 1.2 }
+
+[[character.cantarella.material]]
+scattering = "#dadbf1"
+skin = "#bfd2e1"
+outline = { colour = "#74777e", width = 1.2 }
+
+[[character.cantarella.material]]
+scattering = "#dadbf1"
+
+[character.carlotta.meshes]
+13758-72588-64425-22266-1932-72 = [8, 9, 9, 10, 0, 0]
+13758-93330-65406-1932-84 = [3, 4, 5, 0, 0]
+20952-11706 = [6, 7]
+20952-23217 = [1, 2]
+20952-23217-13758-72588-64425-22266-1932-72 = [1, 2, 8, 9, 9, 10, 0, 0]
+20952-23217-13758-93330-65406-1932-84 = [1, 2, 3, 4, 5, 0, 0]
+
+[[character.carlotta.material]]
+scattering = "#e9cda9"
+outline = { colour = "#a6a6a6", width = 0.7 }
+
+[[character.carlotta.material]]
+scattering = "#e9cda9"
+outline = { colour = "#b2b2b2", width = 0.7 }
+
+[[character.carlotta.material]]
+scattering = "#000000"
+skin = "#e1d5cd"
+outline = { colour = "#ca9186", width = 0.7 }
+
+[[character.carlotta.material]]
+scattering = "#bcbcbc"
+skin = "#e1d5cd"
+outline = { colour = "#000000", width = 1.0 }
+
+[[character.carlotta.material]]
+scattering = "#bcbcbc"
+skin = "#e1d5cd"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.carlotta.material]]
+scattering = "#000000"
+outline = { colour = "#bcbcbc", width = 0.7 }
+
+[[character.carlotta.material]]
+scattering = "#000000"
+
+[[character.carlotta.material]]
+scattering = "#bcbcbc"
+skin = "#f8ccab"
+outline = { colour = "#ca9186", width = 0.7 }
+
+[[character.carlotta.material]]
+scattering = "#bcbcbc"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.0 }
+
+[[character.carlotta.material]]
+scattering = "#bcbcbc"
+
+[character.cartethyia.meshes]
+12870-36372-12750-69000-48579-14418-2028-15558 = [1, 1, 2, 3, 4, 5, 0, 6]
+19545-31272-12822-98856-64437-20778-6162-2004 = [7, 8, 9, 10, 11, 12, 13, 0]
+
+[[character.cartethyia.material]]
+scattering = "#e1d9ac"
+outline = { colour = "#a29f89", width = 1.0 }
+
+[[character.cartethyia.material]]
+scattering = "#9e9e9e"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.cartethyia.material]]
+scattering = "#d2d5d7"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.cartethyia.material]]
+scattering = "#b3bfd7"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.cartethyia.material]]
+scattering = "#eaf5ff"
+outline = { colour = "#000000", width = 0.5 }
+
+[[character.cartethyia.material]]
+scattering = "#b2bed6"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.cartethyia.material]]
+scattering = "#fffbed"
+outline = { colour = "#898989", width = 1.2 }
+
+[[character.cartethyia.material]]
+scattering = "#fffbed"
+outline = { colour = "#a78e6e", width = 1.5 }
+
+[[character.cartethyia.material]]
+scattering = "#d2d5d7"
+skin = "#e7d6cb"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.cartethyia.material]]
+scattering = "#d2d5d7"
+skin = "#e7d6cb"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.cartethyia.material]]
+scattering = "#aaa5b6"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.cartethyia.material]]
+scattering = "#97a8bf"
+outline = { colour = "#000000", width = 1.0 }
+
+[[character.cartethyia.material]]
+scattering = "#97a8bf"
+
+[character.changli.meshes]
+40269-18657-11904-14958-126183-29952-2028-34692 = [6, 6, 3, 7, 8, 9, 0, 7]
+40269-18657-11904-82533-46512-84606-2028-102 = [1, 2, 3, 4, 4, 5, 0, 0]
+
+[[character.changli.material]]
+scattering = "#829bce"
+outline = { colour = "#9e6b6f", width = 1.2 }
+
+[[character.changli.material]]
+scattering = "#829bce"
+outline = { colour = "#8d6a6c", width = 1.2 }
+
+[[character.changli.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6560", width = 1.5 }
+
+[[character.changli.material]]
+scattering = "#9d9fb5"
+skin = "#f8ccab"
+outline = { colour = "#272727", width = 1.5 }
+
+[[character.changli.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#272727", width = 1.5 }
+
+[[character.changli.material]]
+scattering = "#829bce"
+outline = { colour = "#4a3637", width = 1.2 }
+
+[[character.changli.material]]
+scattering = "#c7c6d2"
+
+[[character.changli.material]]
+scattering = "#c7c6d2"
+skin = "#f8ccab"
+outline = { colour = "#656565", width = 1.5 }
+
+[[character.changli.material]]
+scattering = "#c7c6d2"
+outline = { colour = "#5f5f5f", width = 1.5 }
+
+[character.chisa.meshes]
+13566-36834-13494-108702-105798-7602-1362 = [1, 2, 3, 4, 5, 0, 0]
+13602-64224-13494-87435-71643-28176-1362-540 = [6, 7, 8, 9, 10, 11, 0, 12]
+
+[[character.chisa.material]]
+scattering = "#c1aea7"
+outline = { colour = "#000000", width = 1.0 }
+
+[[character.chisa.material]]
+scattering = "#c1aea7"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.chisa.material]]
+scattering = "#000000"
+skin = "#f8dae1"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.chisa.material]]
+scattering = "#f8eaeb"
+skin = "#f8dae1"
+outline = { colour = "#505050", width = 1.5 }
+
+[[character.chisa.material]]
+scattering = "#dccece"
+skin = "#f8dae1"
+outline = { colour = "#4d4d4d", width = 1.5 }
+
+[[character.chisa.material]]
+scattering = "#c1aea7"
+
+[[character.chisa.material]]
+scattering = "#563f4c"
+outline = { colour = "#7a5065", width = 1.2 }
+
+[[character.chisa.material]]
+scattering = "#000000"
+
+[[character.chisa.material]]
+scattering = "#a18988"
+outline = { colour = "#656565", width = 2.0 }
+
+[[character.chisa.material]]
+scattering = "#b9aeaf"
+outline = { colour = "#636363", width = 2.5 }
+
+[[character.chisa.material]]
+scattering = "#c6beb5"
+outline = { colour = "#656565", width = 1.5 }
+
+[[character.chisa.material]]
+scattering = "#000000"
+outline = { colour = "#656565", width = 1.7 }
+
+[character.chixia.meshes]
+8151-20769-10146-57726-43242-1548-297 = [1, 2, 3, 4, 5, 0, 0]
+
+[[character.chixia.material]]
+scattering = "#b28686"
+outline = { colour = "#2c0606", width = 1.2 }
+
+[[character.chixia.material]]
+scattering = "#b28686"
+outline = { colour = "#310807", width = 1.2 }
+
+[[character.chixia.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.2 }
+
+[[character.chixia.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#413232", width = 1.5 }
+
+[[character.chixia.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#3a3131", width = 1.5 }
+
+[character.ciaccona.meshes]
+14181-23601-12342-64959-61266-52302-2028-20070 = [1, 1, 2, 3, 4, 3, 0, 5]
+
+[[character.ciaccona.material]]
+scattering = "#c09193"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.ciaccona.material]]
+scattering = "#000000"
+skin = "#e1d5cd"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.ciaccona.material]]
+scattering = "#cac8e3"
+skin = "#e1d5cd"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.ciaccona.material]]
+scattering = "#d7e1ed"
+skin = "#e1d5cd"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.ciaccona.material]]
+scattering = "#eaf5ff"
+
+[character.danjin.meshes]
+8835-16128-10575-50568-33063-1224 = [1, 2, 3, 4, 4, 0]
+
+[[character.danjin.material]]
+scattering = "#000000"
+outline = { colour = "#580d0d", width = 0.8 }
+
+[[character.danjin.material]]
+scattering = "#000000"
+outline = { colour = "#580d0d", width = 1.0 }
+
+[[character.danjin.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.2 }
+
+[[character.danjin.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#2e2626", width = 1.5 }
+
+[character.denia.meshes]
+12948-18876-492-1530 = [3, 5, 0, 0]
+12948-75738-10902-1530 = [3, 5, 6, 0]
+26196-52638-12948-59412-54150-83844-10902-1530 = [1, 2, 3, 3, 4, 5, 6, 0]
+26196-52638-59412-54150 = [7, 8, 3, 9]
+
+[[character.denia.material]]
+scattering = "#e2e5e5"
+outline = { colour = "#8a6271", width = 2.0 }
+
+[[character.denia.material]]
+scattering = "#e2e5e5"
+
+[[character.denia.material]]
+scattering = "#f1d8ca"
+
+[[character.denia.material]]
+scattering = "#a6b1cf"
+outline = { colour = "#707070", width = 1.5 }
+
+[[character.denia.material]]
+scattering = "#a2a0bc"
+outline = { colour = "#707070", width = 1.5 }
+
+[[character.denia.material]]
+scattering = "#a2a0bc"
+
+[[character.denia.material]]
+scattering = "#e2e6e6"
+outline = { colour = "#8a6271", width = 2.0 }
+
+[[character.denia.material]]
+scattering = "#e2e6e6"
+
+[[character.denia.material]]
+scattering = "#616895"
+outline = { colour = "#707070", width = 1.5 }
+
+[character.encore.meshes]
+30354-33990-10929-10506-14406-25500-1188-144 = [1, 2, 3, 4, 5, 5, 0, 0]
+
+[[character.encore.material]]
+scattering = "#000000"
+outline = { colour = "#ffffff", width = 1.5 }
+
+[[character.encore.material]]
+scattering = "#000000"
+outline = { colour = "#473131", width = 1.5 }
+
+[[character.encore.material]]
+scattering = "#bcbcbc"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.5 }
+
+[[character.encore.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.2 }
+
+[[character.encore.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#895962", width = 1.2 }
+
+[character.galbrena.meshes]
+13113-29895-12318-105996-97761-15702-1614-1398 = [1, 1, 2, 3, 4, 5, 0, 0]
+
+[[character.galbrena.material]]
+scattering = "#e1dde7"
+outline = { colour = "#5a5d65", width = 1.2 }
+
+[[character.galbrena.material]]
+scattering = "#000000"
+skin = "#f8e5d9"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.galbrena.material]]
+scattering = "#e4dfee"
+skin = "#f8e5d9"
+outline = { colour = "#5e5e5e", width = 1.5 }
+
+[[character.galbrena.material]]
+scattering = "#e4dfee"
+skin = "#f8e5d9"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.galbrena.material]]
+scattering = "#d7d7e1"
+outline = { colour = "#515263", width = 1.2 }
+
+[character.hiyuki.meshes]
+29535-30096-13404-94557-81372-20256-9270-1596 = [6, 7, 8, 9, 10, 9, 9, 0]
+31245-30837-13404-115707-98136-56400-1596 = [1, 1, 2, 3, 4, 5, 0]
+
+[[character.hiyuki.material]]
+scattering = "#c1bea9"
+outline = { colour = "#5a5d65", width = 1.5 }
+
+[[character.hiyuki.material]]
+scattering = "#a198bc"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.hiyuki.material]]
+scattering = "#a198bc"
+outline = { colour = "#444444", width = 1.5 }
+
+[[character.hiyuki.material]]
+scattering = "#a198bc"
+outline = { colour = "#575757", width = 1.5 }
+
+[[character.hiyuki.material]]
+scattering = "#a198bc"
+outline = { colour = "#616362", width = 1.5 }
+
+[[character.hiyuki.material]]
+scattering = "#c6c5bd"
+outline = { colour = "#5a5d65", width = 1.5 }
+
+[[character.hiyuki.material]]
+scattering = "#c6c5bd"
+outline = { colour = "#5a5d65", width = 1.2 }
+
+[[character.hiyuki.material]]
+scattering = "#000000"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.hiyuki.material]]
+scattering = "#f3faff"
+outline = { colour = "#5e5e5e", width = 1.5 }
+
+[[character.hiyuki.material]]
+scattering = "#f3faff"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.hsin.meshes]
+20052-37131-17352-40068-71196-45594-18246-55656-1428 = [8, 9, 10, 11, 12, 13, 6, 12, 0]
+24111-27075-17274-65796-1428-73890-38106-107763 = [1, 2, 3, 4, 0, 5, 6, 7]
+
+[[character.hsin.material]]
+scattering = "#c1cfd1"
+outline = { colour = "#545454", width = 1.5 }
+
+[[character.hsin.material]]
+scattering = "#c1cfd1"
+outline = { colour = "#424242", width = 1.5 }
+
+[[character.hsin.material]]
+scattering = "#000000"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.hsin.material]]
+scattering = "#bababa"
+outline = { colour = "#000000", width = 1.8 }
+
+[[character.hsin.material]]
+scattering = "#cdc2be"
+outline = { colour = "#606060", width = 1.5 }
+
+[[character.hsin.material]]
+scattering = "#85a6de"
+
+[[character.hsin.material]]
+scattering = "#bebebe"
+outline = { colour = "#000000", width = 1.7 }
+
+[[character.hsin.material]]
+scattering = "#d7d1e7"
+outline = { colour = "#545454", width = 1.5 }
+
+[[character.hsin.material]]
+scattering = "#d7d1e7"
+outline = { colour = "#545454", width = 2.0 }
+
+[[character.hsin.material]]
+scattering = "#ececec"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.hsin.material]]
+scattering = "#dadada"
+outline = { colour = "#000000", width = 1.8 }
+
+[[character.hsin.material]]
+scattering = "#c9cbd3"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.hsin.material]]
+scattering = "#d7d1e7"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.iuno.meshes]
+13860-59466-12084-74298-112440-19578-1464-4800 = [1, 2, 3, 4, 5, 6, 0, 5]
+
+[[character.iuno.material]]
+scattering = "#c5c2d3"
+outline = { colour = "#3f424a", width = 1.2 }
+
+[[character.iuno.material]]
+scattering = "#d1cfe1"
+outline = { colour = "#69687b", width = 1.2 }
+
+[[character.iuno.material]]
+scattering = "#000000"
+skin = "#e1d5cd"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.iuno.material]]
+scattering = "#af9ec4"
+skin = "#e1d5cd"
+outline = { colour = "#696969", width = 1.5 }
+
+[[character.iuno.material]]
+scattering = "#af9ec4"
+skin = "#e1d5cd"
+outline = { colour = "#707070", width = 1.5 }
+
+[[character.iuno.material]]
+scattering = "#af9ec4"
+
+[character.jianxin.meshes]
+11457-25437-10869-43515-35379-1512-198 = [1, 2, 3, 4, 5, 0, 0]
+
+[[character.jianxin.material]]
+scattering = "#000000"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.jianxin.material]]
+scattering = "#000000"
+outline = { colour = "#000000", width = 1.0 }
+
+[[character.jianxin.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.jianxin.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.jianxin.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.2 }
+
+[character.jingran.meshes]
+22512-30141-17490-85356-69876-35220-1302 = [1, 2, 3, 4, 5, 6, 0]
+
+[[character.jingran.material]]
+scattering = "#aab3b1"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.jingran.material]]
+scattering = "#aab3b1"
+outline = { colour = "#1d242a", width = 1.2 }
+
+[[character.jingran.material]]
+scattering = "#dad0ba"
+outline = { colour = "#957a75", width = 1.0 }
+
+[[character.jingran.material]]
+scattering = "#dad0ba"
+outline = { colour = "#000000", width = 2.0 }
+
+[[character.jingran.material]]
+scattering = "#cbbfb8"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.jingran.material]]
+scattering = "#cbc4ad"
+outline = { colour = "#000000", width = 2.0 }
+
+[character.jinhsi.meshes]
+5790-27444-12090-88365-33960-1548-252 = [1, 2, 3, 4, 5, 0, 0]
+7518-53454-12090-55536-93894-1548-228-17232 = [6, 6, 7, 8, 8, 0, 0, 9]
+
+[[character.jinhsi.material]]
+scattering = "#a3b1bb"
+outline = { colour = "#6b6b6c", width = 1.0 }
+
+[[character.jinhsi.material]]
+scattering = "#a3b1bb"
+outline = { colour = "#8b8c8d", width = 1.2 }
+
+[[character.jinhsi.material]]
+scattering = "#bbbbbb"
+skin = "#e1d5cd"
+outline = { colour = "#89706b", width = 1.5 }
+
+[[character.jinhsi.material]]
+scattering = "#9492bb"
+skin = "#e1d5cd"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.jinhsi.material]]
+scattering = "#9492bb"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.jinhsi.material]]
+scattering = "#9ba6b5"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.jinhsi.material]]
+scattering = "#000000"
+skin = "#e1d5cd"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.jinhsi.material]]
+scattering = "#cac8e3"
+skin = "#e1d5cd"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.jinhsi.material]]
+scattering = "#eaf5ff"
+
+[character.jiyan.meshes]
+17841-9132-11004-45609-24909-1416-162 = [1, 1, 2, 3, 4, 0, 0]
+
+[[character.jiyan.material]]
+scattering = "#000000"
+outline = { colour = "#16323f", width = 1.2 }
+
+[[character.jiyan.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.jiyan.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.jiyan.material]]
+scattering = "#000000"
+outline = { colour = "#000000", width = 1.2 }
+
+[character.lily.meshes]
+18183-23853-15372-52602-73914-70956-17568-1338 = [1, 2, 3, 4, 5, 6, 7, 0]
+
+[[character.lily.material]]
+scattering = "#ebdfef"
+outline = { colour = "#979a9b", width = 1.6 }
+
+[[character.lily.material]]
+scattering = "#ebdfef"
+outline = { colour = "#979a9b", width = 1.2 }
+
+[[character.lily.material]]
+scattering = "#bbbabe"
+outline = { colour = "#7c6560", width = 1.0 }
+
+[[character.lily.material]]
+scattering = "#adc4c6"
+outline = { colour = "#272727", width = 1.5 }
+
+[[character.lily.material]]
+scattering = "#bbbabe"
+outline = { colour = "#272727", width = 1.5 }
+
+[[character.lily.material]]
+scattering = "#5d7478"
+outline = { colour = "#272727", width = 2.0 }
+
+[[character.lily.material]]
+scattering = "#f3def2"
+outline = { colour = "#696969", width = 2.0 }
+
+[character.lingyang.meshes]
+7884-18936-11040-40377-42102-1188-270 = [1, 2, 3, 4, 5, 0, 0]
+
+[[character.lingyang.material]]
+scattering = "#959595"
+outline = { colour = "#272419", width = 1.0 }
+
+[[character.lingyang.material]]
+scattering = "#959595"
+outline = { colour = "#2d2a1e", width = 0.9 }
+
+[[character.lingyang.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.5 }
+
+[[character.lingyang.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#221d11", width = 1.5 }
+
+[[character.lingyang.material]]
+scattering = "#7c7c7c"
+outline = { colour = "#363326", width = 1.5 }
+
+[character.lucilla.meshes]
+69402 = [6]
+75024-32880 = [3, 5]
+9915-42048-12636-75024-90810-32880-1548 = [1, 1, 2, 3, 4, 5, 0]
+9915-42048-12636-90810-1548 = [1, 1, 2, 4, 0]
+
+[[character.lucilla.material]]
+scattering = "#1e1728"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.lucilla.material]]
+scattering = "#000000"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.lucilla.material]]
+scattering = "#708897"
+outline = { colour = "#656565", width = 1.5 }
+
+[[character.lucilla.material]]
+scattering = "#cab58b"
+outline = { colour = "#636363", width = 2.0 }
+
+[[character.lucilla.material]]
+scattering = "#9da4bc"
+outline = { colour = "#656565", width = 1.5 }
+
+[[character.lucilla.material]]
+scattering = "#2c2c2d"
+outline = { colour = "#656565", width = 1.5 }
+
+[character.lucy.meshes]
+26391-6768-17412-49812-34494-26598-1440 = [1, 2, 3, 4, 5, 5, 0]
+
+[[character.lucy.material]]
+scattering = "#d0a5d1"
+outline = { colour = "#414141", width = 1.5 }
+
+[[character.lucy.material]]
+scattering = "#005fbc"
+outline = { colour = "#7a5065", width = 0.7 }
+
+[[character.lucy.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#ab8181", width = 1.2 }
+
+[[character.lucy.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#595959", width = 1.5 }
+
+[[character.lucy.material]]
+scattering = "#bdc7cb"
+outline = { colour = "#3f3f3f", width = 1.5 }
+
+[character.lumi.meshes]
+16794-41601-11817-72681-90942-1224-246-7716 = [1, 2, 3, 4, 5, 0, 0, 4]
+
+[[character.lumi.material]]
+scattering = "#e1e1e1"
+outline = { colour = "#000000", width = 0.9 }
+
+[[character.lumi.material]]
+scattering = "#d5d5d5"
+outline = { colour = "#000000", width = 0.8607 }
+
+[[character.lumi.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#5f2c28", width = 1.2 }
+
+[[character.lumi.material]]
+scattering = "#88b6be"
+skin = "#fff1e7"
+outline = { colour = "#000000", width = 1.3 }
+
+[[character.lumi.material]]
+scattering = "#9c9c9c"
+skin = "#fff1e7"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.lupa.meshes]
+14832-28983-16908-72228-51282-34062-35466-1476 = [1, 1, 2, 3, 4, 5, 6, 0]
+14832-28983-16908-72228-51282-35466-1476 = [1, 1, 2, 3, 4, 6, 0]
+30825-2988 = [7, 0]
+34062 = [5]
+
+[[character.lupa.material]]
+scattering = "#c495aa"
+outline = { colour = "#7a5065", width = 1.2 }
+
+[[character.lupa.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.lupa.material]]
+scattering = "#dccece"
+skin = "#f8ccab"
+outline = { colour = "#656565", width = 1.5 }
+
+[[character.lupa.material]]
+scattering = "#dccece"
+outline = { colour = "#636363", width = 1.2 }
+
+[[character.lupa.material]]
+scattering = "#dac5b8"
+
+[[character.lupa.material]]
+scattering = "#b8b7b3"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.lupa.material]]
+scattering = "#000000"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.luuk.meshes]
+21051-38685-13578-37896-65247-63156-12294-1356 = [1, 2, 3, 4, 5, 6, 7, 0]
+
+[[character.luuk.material]]
+scattering = "#b4ab57"
+outline = { colour = "#7c7665", width = 1.2 }
+
+[[character.luuk.material]]
+scattering = "#b4ab57"
+outline = { colour = "#7c7665", width = 1.3 }
+
+[[character.luuk.material]]
+scattering = "#000000"
+skin = "#c0c4aa"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.luuk.material]]
+scattering = "#9da4bc"
+outline = { colour = "#4e4e4e", width = 1.5 }
+
+[[character.luuk.material]]
+scattering = "#9da4bc"
+outline = { colour = "#6c6c6c", width = 1.5 }
+
+[[character.luuk.material]]
+scattering = "#9da4bc"
+outline = { colour = "#575757", width = 2.0 }
+
+[[character.luuk.material]]
+scattering = "#9da4bc"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.lynae.meshes]
+14520 = [3]
+17550-43452-12324-97971-83136-8511-36993-1608 = [1, 2, 3, 4, 5, 6, 7, 0]
+17970-45636-12324-97926-100314-27300-7344-1608 = [1, 1, 8, 9, 10, 11, 12, 0]
+
+[[character.lynae.material]]
+scattering = "#bbfff1"
+outline = { colour = "#a29f89", width = 1.2 }
+
+[[character.lynae.material]]
+scattering = "#bbfff1"
+outline = { colour = "#7f7d6b", width = 1.2 }
+
+[[character.lynae.material]]
+scattering = "#000000"
+
+[[character.lynae.material]]
+scattering = "#12455d"
+outline = { colour = "#696969", width = 2.0 }
+
+[[character.lynae.material]]
+scattering = "#f0f0f0"
+outline = { colour = "#838085", width = 2.0 }
+
+[[character.lynae.material]]
+scattering = "#dff7dc"
+outline = { colour = "#000000", width = 1.3 }
+
+[[character.lynae.material]]
+scattering = "#36a0d2"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.lynae.material]]
+scattering = "#000000"
+skin = "#f8e8d0"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.lynae.material]]
+scattering = "#d9d7f6"
+outline = { colour = "#6e6e6e", width = 1.2 }
+
+[[character.lynae.material]]
+scattering = "#adb8cf"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.lynae.material]]
+scattering = "#bec6d7"
+outline = { colour = "#5d5d5d", width = 1.0 }
+
+[[character.lynae.material]]
+scattering = "#d7edff"
+outline = { colour = "#696969", width = 1.2 }
+
+[character.mornye.meshes]
+19635-51216-13308-59316-87258-56754-8568-1596 = [8, 9, 10, 11, 12, 11, 5, 0]
+19719-43842-13308-83982-12642-77604-1596-21084 = [1, 2, 3, 4, 5, 6, 0, 7]
+
+[[character.mornye.material]]
+scattering = "#d8d9dd"
+outline = { colour = "#4e5563", width = 1.0 }
+
+[[character.mornye.material]]
+scattering = "#d8d9dd"
+outline = { colour = "#4e5563", width = 1.5 }
+
+[[character.mornye.material]]
+scattering = "#f3f0f3"
+skin = "#f8e2e5"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.mornye.material]]
+scattering = "#f3f0f3"
+outline = { colour = "#595867", width = 1.5 }
+
+[[character.mornye.material]]
+scattering = "#dee1eb"
+outline = { colour = "#727991", width = 1.5 }
+
+[[character.mornye.material]]
+scattering = "#b1aeb1"
+outline = { colour = "#5e5e5e", width = 1.5 }
+
+[[character.mornye.material]]
+scattering = "#9f9f9f"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.mornye.material]]
+scattering = "#d8d9dd"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.mornye.material]]
+scattering = "#d8d9dd"
+outline = { colour = "#4e5563", width = 1.2 }
+
+[[character.mornye.material]]
+scattering = "#9f9f9f"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.mornye.material]]
+scattering = "#926c57"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.mornye.material]]
+scattering = "#9c89bc"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.mortefi.meshes]
+20436-8286-5562-42630-13146-16980-1728-297 = [1, 2, 3, 4, 5, 6, 0, 0]
+
+[[character.mortefi.material]]
+scattering = "#c71d7e"
+outline = { colour = "#611d15", width = 1.0 }
+
+[[character.mortefi.material]]
+scattering = "#c71d7e"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.5 }
+
+[[character.mortefi.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#363330", width = 1.5 }
+
+[[character.mortefi.material]]
+scattering = "#9395b7"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.mortefi.material]]
+scattering = "#000000"
+outline = { colour = "#232327", width = 1.5 }
+
+[[character.mortefi.material]]
+scattering = "#000000"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.phoebe.meshes]
+13254-32517-14568-55686-77277-1584-1974 = [1, 2, 3, 4, 4, 5, 0]
+
+[[character.phoebe.material]]
+scattering = "#ffec00"
+outline = { colour = "#7f7440", width = 1.2 }
+
+[[character.phoebe.material]]
+scattering = "#ffec00"
+outline = { colour = "#7f7440", width = 1.5 }
+
+[[character.phoebe.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.phoebe.material]]
+scattering = "#e3e6ea"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.phoebe.material]]
+scattering = "#e9efff"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.phrolova.meshes]
+17916-39900-11355-113721-69111-1797-801 = [1, 1, 2, 3, 4, 0, 0]
+
+[[character.phrolova.material]]
+scattering = "#c4d1d7"
+outline = { colour = "#44594e", width = 1.2 }
+
+[[character.phrolova.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.2 }
+
+[[character.phrolova.material]]
+scattering = "#a2a2a2"
+skin = "#f8ccab"
+outline = { colour = "#632929", width = 1.5 }
+
+[[character.phrolova.material]]
+scattering = "#a2a2a2"
+outline = { colour = "#635758", width = 1.5 }
+
+[character.qingxiao.meshes]
+18078-45453-14022-91068-57756-47034-1626-20976 = [1, 1, 2, 3, 4, 5, 0, 6]
+
+[[character.qingxiao.material]]
+scattering = "#d2f5f8"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.qingxiao.material]]
+scattering = "#efedfb"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.qingxiao.material]]
+scattering = "#efedfb"
+outline = { colour = "#696969", width = 2.0 }
+
+[[character.qingxiao.material]]
+scattering = "#efedfb"
+outline = { colour = "#707070", width = 2.0 }
+
+[[character.qingxiao.material]]
+scattering = "#efedfb"
+outline = { colour = "#000000", width = 2.0 }
+
+[[character.qingxiao.material]]
+scattering = "#eff4e8"
+outline = { colour = "#696969", width = 2.0 }
+
+[character.qiuyuan.meshes]
+26760-29517-13650-56844-42333-79254-1548 = [1, 1, 2, 3, 4, 5, 0]
+
+[[character.qiuyuan.material]]
+scattering = "#b1a3a8"
+outline = { colour = "#2e3641", width = 1.2 }
+
+[[character.qiuyuan.material]]
+scattering = "#000000"
+skin = "#e7ccb8"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.qiuyuan.material]]
+scattering = "#e5e0e6"
+skin = "#e7ccb8"
+outline = { colour = "#56606b", width = 1.5 }
+
+[[character.qiuyuan.material]]
+scattering = "#ccbaa2"
+outline = { colour = "#3e3c38", width = 1.5 }
+
+[[character.qiuyuan.material]]
+scattering = "#d3d3e6"
+skin = "#e7ccb8"
+outline = { colour = "#56606b", width = 1.5 }
+
+[character.rebecca.meshes]
+11133-34119-16116-31812-1290 = [1, 2, 3, 5, 0]
+11133-34119-16116-63114-31812-18798-1290 = [1, 2, 3, 4, 5, 4, 0]
+63114-18798 = [4, 4]
+63720-64536 = [4, 6]
+
+[[character.rebecca.material]]
+scattering = "#a6cdc8"
+outline = { colour = "#49716a", width = 1.2 }
+
+[[character.rebecca.material]]
+scattering = "#a6cdc8"
+outline = { colour = "#213632", width = 2.0 }
+
+[[character.rebecca.material]]
+scattering = "#878fb0"
+outline = { colour = "#456476", width = 1.2 }
+
+[[character.rebecca.material]]
+scattering = "#878fb0"
+outline = { colour = "#656565", width = 2.0 }
+
+[[character.rebecca.material]]
+scattering = "#878fb0"
+outline = { colour = "#656565", width = 1.5 }
+
+[[character.rebecca.material]]
+scattering = "#4e575f"
+outline = { colour = "#656565", width = 1.5 }
+
+[character.roccia.meshes]
+20730-37245-18522-72930-96978-13956-2568 = [1, 1, 2, 3, 4, 5, 0]
+
+[[character.roccia.material]]
+scattering = "#7c7c7c"
+outline = { colour = "#5b6e9e", width = 0.5 }
+
+[[character.roccia.material]]
+scattering = "#bcbcbc"
+skin = "#f8ccab"
+outline = { colour = "#bd7867", width = 1.5 }
+
+[[character.roccia.material]]
+scattering = "#aaaaaa"
+outline = { colour = "#000000", width = 0.5 }
+
+[[character.roccia.material]]
+scattering = "#bcbcbc"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 0.7 }
+
+[[character.roccia.material]]
+scattering = "#afafaf"
+skin = "#f8ccab"
+outline = { colour = "#656565", width = 0.5 }
+
+[character.rover.meshes]
+18831-22875-14676-63762-52410-1542-129 = [1, 1, 2, 3, 3, 0, 0]
+20499-31572-14676-79839-80718-1542 = [1, 1, 4, 5, 6, 0]
+
+[[character.rover.material]]
+scattering = "#4a4531"
+outline = { colour = "#272727", width = 0.7 }
+
+[[character.rover.material]]
+scattering = "#000000"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.rover.material]]
+scattering = "#9f9f9f"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.rover.material]]
+scattering = "#000000"
+skin = "#ecebeb"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.rover.material]]
+scattering = "#b3bbe1"
+outline = { colour = "#000000", width = 1.7 }
+
+[[character.rover.material]]
+scattering = "#9da4bc"
+outline = { colour = "#000000", width = 1.7 }
+
+[character.rovermale.meshes]
+20601-14754-55329-52452-1536-66-32112 = [1, 2, 3, 4, 0, 0, 5]
+53259-14754-51666-65388-1536 = [1, 6, 4, 4, 0]
+
+[[character.rovermale.material]]
+scattering = "#2e3036"
+outline = { colour = "#272626", width = 0.7 }
+
+[[character.rovermale.material]]
+scattering = "#000000"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.rovermale.material]]
+scattering = "#9da4bc"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.rovermale.material]]
+scattering = "#9da4bc"
+outline = { colour = "#4e4e4e", width = 1.5 }
+
+[[character.rovermale.material]]
+scattering = "#2e3036"
+
+[[character.rovermale.material]]
+scattering = "#000000"
+skin = "#fff2f1"
+outline = { colour = "#957a75", width = 1.2 }
+
+[character.sanhua.meshes]
+8199-7158-9684-11328-60678-45822-1380 = [1, 1, 2, 3, 4, 4, 0]
+9495-13620-9684-98160-43116-1380 = [5, 1, 2, 6, 6, 0]
+
+[[character.sanhua.material]]
+scattering = "#aaaaaa"
+outline = { colour = "#555559", width = 0.7 }
+
+[[character.sanhua.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.sanhua.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.sanhua.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.sanhua.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#555559", width = 0.7 }
+
+[[character.sanhua.material]]
+scattering = "#959595"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.shorekeeper.meshes]
+12846-18207-13392-33537-102810-34452-1686-36252 = [1, 1, 2, 3, 4, 5, 0, 6]
+
+[[character.shorekeeper.material]]
+scattering = "#7b7998"
+outline = { colour = "#4e5563", width = 1.5 }
+
+[[character.shorekeeper.material]]
+scattering = "#000000"
+skin = "#e1d5cd"
+outline = { colour = "#6c5854", width = 1.2 }
+
+[[character.shorekeeper.material]]
+scattering = "#97a8bf"
+outline = { colour = "#30383d", width = 1.5 }
+
+[[character.shorekeeper.material]]
+scattering = "#9bacbf"
+skin = "#e1d5cd"
+outline = { colour = "#353641", width = 1.5 }
+
+[[character.shorekeeper.material]]
+scattering = "#eaf5ff"
+
+[[character.shorekeeper.material]]
+scattering = "#97a8bf"
+
+[character.sigrika.meshes]
+29307-55257-13302-98430-72630-43371-1488 = [1, 1, 2, 3, 4, 5, 0]
+
+[[character.sigrika.material]]
+scattering = "#cbb9b8"
+outline = { colour = "#594e42", width = 2.0 }
+
+[[character.sigrika.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.sigrika.material]]
+scattering = "#d0d3da"
+outline = { colour = "#696969", width = 2.0 }
+
+[[character.sigrika.material]]
+scattering = "#c5c6cb"
+outline = { colour = "#707070", width = 2.0 }
+
+[[character.sigrika.material]]
+scattering = "#dddde7"
+outline = { colour = "#656565", width = 2.0 }
+
+[character.suisui.meshes]
+28833-46194-14256-105696-52128-27642-1542 = [1, 2, 3, 4, 5, 4, 0]
+
+[[character.suisui.material]]
+scattering = "#bfa180"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.suisui.material]]
+scattering = "#bfa180"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.suisui.material]]
+scattering = "#fdf5ac"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.suisui.material]]
+scattering = "#fdf5ac"
+outline = { colour = "#696969", width = 2.0 }
+
+[[character.suisui.material]]
+scattering = "#fdf5ac"
+outline = { colour = "#707070", width = 2.0 }
+
+[character.suoming.meshes]
+19776-54612-13296-101088-51738-53832-1446 = [1, 2, 3, 4, 5, 5, 0]
+
+[[character.suoming.material]]
+scattering = "#c2b4be"
+outline = { colour = "#a26864", width = 1.2 }
+
+[[character.suoming.material]]
+scattering = "#c2b4be"
+outline = { colour = "#a26864", width = 1.5 }
+
+[[character.suoming.material]]
+scattering = "#000000"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.suoming.material]]
+scattering = "#9da4bc"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.suoming.material]]
+scattering = "#9da4bc"
+outline = { colour = "#4e4e4e", width = 1.5 }
+
+[character.taoqi.meshes]
+10788-12309-10410-66498-33393-1800-60 = [1, 2, 3, 4, 5, 0, 0]
+
+[[character.taoqi.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#a35153", width = 1.2 }
+
+[[character.taoqi.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#b6537e", width = 1.2 }
+
+[[character.taoqi.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.5 }
+
+[[character.taoqi.material]]
+scattering = "#959595"
+skin = "#f8ccab"
+outline = { colour = "#100202", width = 1.5 }
+
+[[character.taoqi.material]]
+scattering = "#959595"
+skin = "#f8ccab"
+outline = { colour = "#221008", width = 1.5 }
+
+[character.verina.meshes]
+16884-25830-10482-48060-42738-1188-84 = [1, 1, 2, 3, 4, 0, 0]
+
+[[character.verina.material]]
+scattering = "#000000"
+outline = { colour = "#957f15", width = 1.5 }
+
+[[character.verina.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.2 }
+
+[[character.verina.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.verina.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#515970", width = 1.5 }
+
+[character.xiangliyao.meshes]
+14907-13692-11508-40671-48414-1608-120-69684 = [1, 1, 2, 3, 4, 0, 0, 5]
+
+[[character.xiangliyao.material]]
+scattering = "#c1bfb8"
+outline = { colour = "#312420", width = 1.2 }
+
+[[character.xiangliyao.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.0 }
+
+[[character.xiangliyao.material]]
+scattering = "#63636a"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 2.0 }
+
+[[character.xiangliyao.material]]
+scattering = "#63636a"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.xiangliyao.material]]
+scattering = "#9ba0c2"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.yangyang.meshes]
+9546-17544-11328-14595-35373-29547-2088-78 = [1, 1, 2, 3, 4, 5, 0, 0]
+
+[[character.yangyang.material]]
+scattering = "#000000"
+outline = { colour = "#272727", width = 0.7 }
+
+[[character.yangyang.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.yangyang.material]]
+scattering = "#000000"
+outline = { colour = "#957a75", width = 1.5 }
+
+[[character.yangyang.material]]
+scattering = "#000000"
+skin = "#fff1e7"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.yangyang.material]]
+scattering = "#000000"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.yangyangxuanling.meshes]
+13842-33159-14184-82884-83268-34740-2040 = [1, 2, 3, 4, 5, 6, 0]
+
+[[character.yangyangxuanling.material]]
+scattering = "#6f737f"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.yangyangxuanling.material]]
+scattering = "#6f737f"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.yangyangxuanling.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#957a75", width = 1.2 }
+
+[[character.yangyangxuanling.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#656565", width = 1.5 }
+
+[[character.yangyangxuanling.material]]
+scattering = "#adb9cb"
+outline = { colour = "#636363", width = 1.2 }
+
+[[character.yangyangxuanling.material]]
+scattering = "#b3b7bc"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.yinlin.meshes]
+21477-42579-11484-32769-87327-1872-90 = [1, 2, 3, 4, 4, 0, 0]
+
+[[character.yinlin.material]]
+scattering = "#000000"
+outline = { colour = "#601515", width = 1.2 }
+
+[[character.yinlin.material]]
+scattering = "#000000"
+outline = { colour = "#7c2829", width = 1.2 }
+
+[[character.yinlin.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#6c5854", width = 1.5 }
+
+[[character.yinlin.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.youhu.meshes]
+12192-23259-16392-63369-33258-22968-1344 = [1, 2, 3, 4, 5, 6, 0]
+
+[[character.youhu.material]]
+scattering = "#6e6a82"
+outline = { colour = "#5b6e9e", width = 0.7 }
+
+[[character.youhu.material]]
+scattering = "#6e6a82"
+outline = { colour = "#5b6e9e", width = 1.5 }
+
+[[character.youhu.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#ba9185", width = 1.5 }
+
+[[character.youhu.material]]
+scattering = "#beabf0"
+skin = "#f8ccab"
+outline = { colour = "#d48c8c", width = 1.5 }
+
+[[character.youhu.material]]
+scattering = "#beabf0"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.youhu.material]]
+scattering = "#bdaaee"
+outline = { colour = "#000000", width = 1.2 }
+
+[character.yuanwu.meshes]
+20031-16683-414-28977-39306-1128-60 = [1, 2, 0, 3, 3, 0, 0]
+
+[[character.yuanwu.material]]
+scattering = "#000000"
+outline = { colour = "#152241", width = 1.2 }
+
+[[character.yuanwu.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6561", width = 1.2 }
+
+[[character.yuanwu.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[character.zani.meshes]
+11400-29532-2184 = [2, 4, 0]
+11400-98958-2184 = [2, 11, 0]
+13902-16269-11400-50364-29532-37341-2184 = [1, 1, 2, 3, 4, 5, 0]
+13902-16269-11400-76884-98958-65454-2184-11508 = [8, 9, 2, 10, 11, 12, 0, 13]
+13902-16269-50364-37341 = [1, 1, 3, 5]
+13902-16269-76884-65454-11508 = [8, 9, 10, 12, 13]
+21330-40428-71364-25896-1140 = [6, 6, 14, 15, 0]
+21330-40428-74862-1140 = [6, 6, 7, 0]
+
+[[character.zani.material]]
+scattering = "#a0b0bc"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.zani.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#7c6560", width = 1.5 }
+
+[[character.zani.material]]
+scattering = "#9d9fb5"
+skin = "#f8ccab"
+outline = { colour = "#272727", width = 1.5 }
+
+[[character.zani.material]]
+scattering = "#9d9fb5"
+skin = "#f8ccab"
+outline = { colour = "#272727", width = 1.0 }
+
+[[character.zani.material]]
+scattering = "#bcbcbc"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.0 }
+
+[[character.zani.material]]
+scattering = "#000000"
+
+[[character.zani.material]]
+scattering = "#9d9fb5"
+skin = "#f8ccab"
+outline = { colour = "#272727", width = 1.2 }
+
+[[character.zani.material]]
+scattering = "#a0b0bc"
+outline = { colour = "#7d7d7d", width = 1.5 }
+
+[[character.zani.material]]
+scattering = "#a0b0bc"
+outline = { colour = "#737373", width = 1.5 }
+
+[[character.zani.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#222222", width = 1.2 }
+
+[[character.zani.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.zani.material]]
+scattering = "#bcbcbc"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.zani.material]]
+scattering = "#91a3a9"
+skin = "#f8ccab"
+
+[[character.zani.material]]
+scattering = "#b48b8c"
+skin = "#f8ccab"
+outline = { colour = "#272727", width = 1.5 }
+
+[[character.zani.material]]
+scattering = "#9d9fb5"
+
+[character.zhezhi.meshes]
+15498-35877-14727-90996-97770-1938-129-3078 = [1, 2, 3, 4, 5, 0, 0, 0]
+
+[[character.zhezhi.material]]
+scattering = "#989daf"
+outline = { colour = "#331a15", width = 0.7 }
+
+[[character.zhezhi.material]]
+scattering = "#989daf"
+outline = { colour = "#000000", width = 1.2 }
+
+[[character.zhezhi.material]]
+scattering = "#000000"
+skin = "#f8ccab"
+outline = { colour = "#6c5854", width = 0.7 }
+
+[[character.zhezhi.material]]
+scattering = "#aaa5b6"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.5 }
+
+[[character.zhezhi.material]]
+scattering = "#aaa5b6"
+skin = "#f8ccab"
+outline = { colour = "#000000", width = 1.2 }
