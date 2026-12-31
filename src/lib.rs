@@ -22,7 +22,7 @@ pub mod zzz;
 #[cfg(feature = "tables")]
 pub use shipped::Shipped;
 pub use stated::Stated;
-pub use table::{Character, Fault, Game, Table, VERSION};
+pub use table::{Character, Fault, Game, Layout, Table, VERSION};
 
 #[cfg(all(doctest, feature = "tables"))]
 #[doc = include_str!("../README.md")]
