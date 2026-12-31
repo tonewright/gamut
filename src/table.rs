@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 use std::collections::BTreeMap;
-use std::fmt;
+use std::fmt::{self, Write};
 
 use serde::de::DeserializeOwned;
 use serde::{Deserialize, Serialize};
@@ -114,13 +114,53 @@ impl<M> Table<M> {
     }
 }
 
+/// All the sections of a mesh whose index ranges match a character's table.
+#[derive(Debug)]
+pub struct Layout<'a, M> {
+    character: &'a Character<M>,
+    slots: &'a [usize],
+}
+
+impl<'a, M> Layout<'a, M> {
+    /// Returns the material of a zero-based section, or none for an absent section or one without a material.
+    pub fn material(&self, slot: usize) -> Option<&'a M> {
+        self.character.number(*self.slots.get(slot)?)
+    }
+}
+
 impl<M> Character<M> {
+    /// Matches a whole mesh by its ordered `[first, count]` index ranges. They must be nonempty and contiguous
+    /// from zero, fit in a `u32` index count and match a complete row of the table.
+    pub fn layout(&self, ranges: &[[u32; 2]]) -> Option<Layout<'_, M>> {
+        let mut mesh = String::new();
+        let mut next = 0_u32;
+        for &[first, count] in ranges {
+            if first != next || count == 0 {
+                return None;
+            }
+            next = first.checked_add(count)?;
+            if first != 0 {
+                mesh.push('-');
+            }
+            write!(mesh, "{count}").ok()?;
+        }
+        let slots = self.meshes.get(&mesh)?;
+        if slots.is_empty() || slots.len() != ranges.len() || slots.iter().any(|&n| n > self.materials.len()) {
+            return None;
+        }
+        Some(Layout { character: self, slots })
+    }
+
+    fn number(&self, number: usize) -> Option<&M> {
+        self.materials.get(number.checked_sub(1)?)
+    }
+
     /// Returns the material of a part: the section of `mesh` that draws `count` indices from `first` on.
     pub fn material(&self, mesh: &str, first: u32, count: u32) -> Option<&M> {
         let mut at = 0_u32;
         for (len, number) in counts(mesh).zip(self.meshes.get(mesh)?) {
             if (at, len?) == (first, count) {
-                return self.materials.get(number.checked_sub(1)?);
+                return self.number(*number);
             }
             at = at.checked_add(len?)?;
         }

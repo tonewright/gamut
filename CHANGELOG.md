@@ -2,6 +2,10 @@
 
 What changed for a program that uses Gamut, newest first.
 
+## Unreleased
+
+- Match a whole mesh with `Character::layout` and look up its materials by zero-based section.
+
 ## 0.2.0
 
 - **A lookup reads only the character it asks for.** The first of *Zenless Zone Zero* takes about 1 ms instead of 28, and

@@ -6,6 +6,30 @@
 use gamut::{wuwa, zzz, Fault, Stated, Table};
 use serde_json::json;
 
+#[test]
+fn a_layout_matches_only_whole_ordered_ranges() {
+    let mut character = gamut::Character::default();
+    character.wear("3-6", [Some(8), None]);
+    let ranges = [[0, 3], [3, 6]];
+    let layout = character.layout(&ranges).unwrap();
+    assert_eq!(layout.material(0), Some(&8));
+    assert_eq!(layout.material(1), None);
+    assert_eq!(layout.material(2), None);
+    assert!(character.layout(&[]).is_none());
+    assert!(character.layout(&ranges[..1]).is_none());
+    for bad in [[[0, 6], [6, 3]], [[0, 3], [2, 6]], [[0, 3], [4, 6]], [[3, 6], [0, 3]]] {
+        assert!(character.layout(&bad).is_none());
+    }
+    character.wear("3-0", [None, None]);
+    character.wear("4294967295-1", [None, None]);
+    assert!(character.layout(&[[0, 3], [3, 0]]).is_none());
+    assert!(character.layout(&[[0, u32::MAX], [u32::MAX, 1]]).is_none());
+    character.meshes.insert("3-6".into(), vec![1]);
+    assert!(character.layout(&ranges).is_none());
+    character.meshes.insert("3-6".into(), vec![1, 2]);
+    assert!(character.layout(&ranges).is_none());
+}
+
 fn stated(numbers: &[(&str, f32)], colours: &[(&str, [f32; 3])]) -> Stated {
     let mut stated = Stated::default();
     stated.numbers.extend(numbers.iter().map(|(name, number)| (name.to_string(), *number)));
